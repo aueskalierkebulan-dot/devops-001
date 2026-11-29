@@ -1,0 +1,4 @@
+Installing test dependencies
+Collecting project requirements
+ERROR: No matching distribution found for example-course-package==9.9.9
+##[error]Process completed with exit code 1.
